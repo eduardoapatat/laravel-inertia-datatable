@@ -1,5 +1,8 @@
 # laravel-inertia-datatable
 
+> [!WARNING]
+> **Legacy.** New work happens in [inertia-datatable-kit](https://github.com/eduardoapatat/inertia-datatable-kit), a redesign whose files you copy into your app instead of installing a package. It covers Vue today; React comes later. This package can still be installed, but it gets no new features.
+
 [![tests](https://github.com/eduardoapatat/laravel-inertia-datatable/actions/workflows/tests.yml/badge.svg)](https://github.com/eduardoapatat/laravel-inertia-datatable/actions/workflows/tests.yml)
 [![starter kit](https://github.com/eduardoapatat/laravel-inertia-datatable/actions/workflows/starter-kit.yml/badge.svg)](https://github.com/eduardoapatat/laravel-inertia-datatable/actions/workflows/starter-kit.yml)
 
